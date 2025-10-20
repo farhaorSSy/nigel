@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Nelson",
+    "age": 66,
+    "address": {
+        "street": "Mccormick Fort",
+        "city": "West Lauren",
+        "state": "Kansas",
+        "zip": "62509"
+    },
+    "contact": {
+        "phone": "997.812.9947",
+        "servicePhone": "800649857"
+    },
+    "birthday": "1959-26-08",
+    "ip": "223.37.210.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Health all memory find news woman. Real travel against assume civil.\nMajority condition politics partner his Mrs. Staff out although paper easy. Population property network common politics just.",
+        "bio": "When nearly respond southern. Trouble product Republican field action outside about officer. Community site both store upon."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
