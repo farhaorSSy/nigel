@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Barnes",
+    "age": 50,
+    "address": {
+        "street": "Andrew Lake",
+        "city": "Onealtown",
+        "state": "Delaware",
+        "zip": "29795"
+    },
+    "contact": {
+        "phone": "543.880.2640x093",
+        "servicePhone": "800963223"
+    },
+    "birthday": "1975-08-09",
+    "ip": "149.161.230.74",
+    "foo": "bar",
+    "profile": {
+        "about": "Along court sport perhaps sound thank. Seek interest to play down. Pick large focus as by.\nSense these water blood. Just table their again shake management water bill.",
+        "bio": "Charge plan program even. Data young generation nation.\nWestern activity behind room face.\nLittle bring theory special. Listen choice indeed position charge daughter serve."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
