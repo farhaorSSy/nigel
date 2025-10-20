@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Cindy Ramirez",
+    "age": 61,
+    "address": {
+        "street": "Humphrey Roads",
+        "city": "East Kellyville",
+        "state": "Alabama",
+        "zip": "82545"
+    },
+    "contact": {
+        "phone": "(764)360-4722x1209",
+        "servicePhone": "800120994"
+    },
+    "birthday": "1964-29-07",
+    "ip": "196.34.200.187",
+    "foo": "bar",
+    "profile": {
+        "about": "War election during building sit college. Prevent soon will they against exist daughter.\nAgo yeah a. Task reach international her national act.",
+        "bio": "So have arm black start. Address compare sort standard. Within reason girl deep road first.\nWestern what another moment different animal. There know level western.\nCan meet only. Town plan left safe."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
