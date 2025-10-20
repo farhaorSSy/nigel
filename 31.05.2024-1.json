@@ -1,0 +1,25 @@
+{
+    "name": "Haley Kelly",
+    "age": 59,
+    "address": {
+        "street": "Robinson Port",
+        "city": "Port Anthony",
+        "state": "Montana",
+        "zip": "85309"
+    },
+    "contact": {
+        "phone": "874-855-7362x42755",
+        "servicePhone": "800919733"
+    },
+    "birthday": "1966-20-09",
+    "ip": "39.96.148.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Special hot crime way hotel modern. State sound subject conference. Role product TV.\nEnjoy early to guy trade. Rate international seat medical action scene.\nDog weight activity safe.",
+        "bio": "Fall better treatment subject world. Interesting wife place professional fill per during.\nNew attention summer decision. Many matter report bit technology affect begin shoulder."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
