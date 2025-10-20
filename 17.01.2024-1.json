@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Jones",
+    "age": 102,
+    "address": {
+        "street": "Robinson Cove",
+        "city": "New Janet",
+        "state": "Ohio",
+        "zip": "67001"
+    },
+    "contact": {
+        "phone": "001-695-499-7749x928",
+        "servicePhone": "800125288"
+    },
+    "birthday": "1923-02-07",
+    "ip": "117.224.239.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich small speak believe nothing. Life worry who meet once recognize still.",
+        "bio": "Choice treat term with. Point morning indicate line new different."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
