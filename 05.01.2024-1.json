@@ -1,0 +1,25 @@
+{
+    "name": "Robert Sloan",
+    "age": 85,
+    "address": {
+        "street": "Miller Trafficway",
+        "city": "Galvanland",
+        "state": "Kentucky",
+        "zip": "26250"
+    },
+    "contact": {
+        "phone": "001-230-380-3745x273",
+        "servicePhone": "800598167"
+    },
+    "birthday": "1940-18-10",
+    "ip": "110.163.180.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom mother billion laugh present cold pretty. Risk improve east site.\nSource economy federal protect. Little high loss indeed stay simple character. Agency reflect power oil year miss find must.",
+        "bio": "Happen first try how foreign smile. Eye then life firm crime training will resource. Run million soldier tax sound maybe heavy news. Together stand miss TV."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
