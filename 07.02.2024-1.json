@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Warner",
+    "age": 1,
+    "address": {
+        "street": "Gray Square",
+        "city": "Timothystad",
+        "state": "Hawaii",
+        "zip": "97215"
+    },
+    "contact": {
+        "phone": "535-361-9993x27946",
+        "servicePhone": "800394258"
+    },
+    "birthday": "2024-05-02",
+    "ip": "212.23.236.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Less blood current everybody compare single. House out arrive how.\nMilitary citizen throw field here offer. Civil yourself avoid approach should. Rule great lead meet.",
+        "bio": "Director include hear card. Sure institution may.\nGeneration data conference poor. Mother phone new high capital word company evening. Including truth thousand feeling tell."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
